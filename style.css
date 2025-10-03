@@ -1,0 +1,338 @@
+@font-face {
+    font-family: f1;
+    src: url(/fonts/sf-pro-text_regular.woff2);
+}
+@font-face {
+    font-family: f2;
+    src: url(/fonts/sf-pro-text_bold.woff2);
+}
+@font-face {
+    font-family: f3;
+    src: url(/fonts/sf-pro-display_regular.woff2);
+}
+*{
+    padding: o;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    background-color: white;
+}
+
+#nav{
+    height: 50px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.392);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 38px;
+    top: 0;
+}
+
+#nav a{
+    text-decoration: none;
+    color: black;
+    font-family: f3;
+    font-weight: 100;
+    font-size: 14px;
+}
+
+.page1{
+   background: url(./img/heroiphone.jpg);
+   height: 80vh;
+   width: 100%;
+   margin-top: 50px;
+   background-size: cover;
+   background-position: center;
+   align-items: center;
+   padding-top: 40px;
+   display: flex;
+   flex-direction: column;
+   gap: 4px;
+   text-align: center;
+}
+.page1 h1{
+    color: white;
+    font-size: 52px;
+    font-family: f1;
+}
+.page1 h4{
+    color: white;
+    font-size: 24px;
+    font-family: f1;
+    font-weight: 100;
+}
+
+.links{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.links button{
+    font-size: 18px;
+    font-family: f3;
+    border: none;
+}
+
+.btn1{
+    background-color: #0171E2;
+    padding: 10px 22px;
+    border-radius: 50px;
+    color: white;
+}
+
+.btn2{
+    color: #0171E2;
+    background-color: transparent;
+    border: 1px solid #0171E2 !important;
+    padding: 10px 20px;
+    border-radius: 50px;
+    &:hover{
+        background-color: #0171E2;
+        color: white;
+        cursor: pointer;
+    }
+}
+
+.page2{
+    margin-top: 15px;
+    height: 80vh;
+    width: 100%;
+    background: url(/img/p2iphone.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    gap: 4px;
+    text-align: center;
+}
+
+.page2 h1{
+    color: black;
+    font-size: 52px;
+    font-family: f1;
+}
+
+.page2 h4{
+    color: black;
+    font-size: 24px;
+    font-family: f1;
+    font-weight: 100;
+}
+
+.page3{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 15px;
+    width: 100%;
+    height: 80vh;
+}
+
+.p31{
+    background: url(/img/iphonefirst.jpg);
+    height: 100%;
+    width: 48%;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+
+}
+
+.p31 h1{
+    color: black;
+    font-size:40px;
+    font-family: f1;
+}
+.p31 h4{
+    color: black;
+    font-size:20px;
+    font-family: f1;
+}
+.links2{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+.links2 button{
+    font-size: 16px;
+    font-family: f3;
+    border: none;
+}
+
+.btnn1{
+    background-color: #0171E2;
+    padding: 8px 15px;
+    border-radius: 50px;
+    color: white;
+}
+
+.btnn2{
+    color: #0171E2;
+    background-color: transparent;
+    border: 1px solid #0171E2 !important;
+    padding: 8px 20px;
+    border-radius: 50px;
+    &:hover{
+        background-color: #0171E2;
+        color: white;
+        cursor: pointer;
+    }
+}
+
+.p32{
+    background: url(/img/earpods.jpg);
+    height: 100%;
+    width: 48%;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.p32 h1{
+    color: black;
+    font-size:40px;
+    font-family: f1;
+}
+.p32 h4{
+    color: black;
+    font-size:20px;
+    font-family: f1;
+}
+
+.page4{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 15px;
+    width: 100%;
+    height: 80vh;
+}
+
+.p41{
+    background: url(/img/iwatch1.jpg);
+    height: 100%;
+    width: 48%;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.p41 h1{
+    color: black;
+    font-size:30px;
+    font-family: f1;
+}
+.p41 h4{
+    color: black;
+    font-size:16px;
+    font-family: f1;
+}
+
+.p42{
+    background: url(/img/iwatch2.jpg);
+    height: 100%;
+    width: 48%;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.p42 h1{
+    color: black;
+    font-size:30px;
+    font-family: f1;
+}
+.p42 h4{
+    color: black;
+    font-size:16px;
+    font-family: f1;
+}
+
+.page5{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 15px;
+    width: 100%;
+    height: 80vh;
+}
+
+.p51{
+    background: url(/img/iwatch3.jpg);
+    height: 100%;
+    width: 48%;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.p51 h1{
+    color: white;
+    font-size:30px;
+    font-family: f1;
+}
+.p51 h4{
+    color: white;
+    font-size:16px;
+    font-family: f1;
+}
+
+.p52{
+    background: url(/img/iphonelast.jpg);
+    height: 100%;
+    width: 48%;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.p52 h1{
+    color: black;
+    font-size:30px;
+    font-family: f1;
+}
+.p52 h4{
+    color: black;
+    font-size:16px;
+    font-family: f1;
+}
